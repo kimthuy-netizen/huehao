@@ -129,7 +129,7 @@
       "brand": "Công ty CP Xây lắp An giang",
       "shortDesc": "Xi măng ACIFA là dòng xi măng do Công ty Cổ phần Xây lắp An Giang sản xuất và phân phối (thành lập từ năm 1995, địa chỉ tại TP. Long Xuyên, An Giang). Sản phẩm thuộc nhóm xi măng poóc lăng hỗn hợp (PCB), được nghiền mịn từ clanhke, thạch cao và phụ gia khoáng.",
       "fullDesc": "ACIFA chủ yếu sử dụng đá vôi (phụ gia đầy giúp tăng độ dẻo, mịn) kết hợp puzơlan (phụ gia hoạt tính) nghiền cùng clinker và thạch cao.",
-      "image": "/uploads/1795358122560_824_baoximangafica3281488185763-265_.jpg",
+      "image": "https://res.cloudinary.com/bjxiqttm/image/upload/v1795655849/baoximangafica3281488185763-265.jpg",
       "extraImages": [],
       "imageAlt": "Xi măng Acifa",
       "availabilityText": "Còn hàng tại kho",
@@ -163,7 +163,7 @@
       "brand": "Công ty Cổ phần Xi măng VICEM Hà Tiên",
       "shortDesc": "Xi măng Hà Tiên PCB40/Xây tô bao 50kg mới xuất kho mỗi ngày, không vón cục.",
       "fullDesc": "Cung cấp trực tiếp từ nhà máy xi măng Hà Tiên. Bảo quản kho khô ráo trên pallet, đáp ứng cả nhu cầu đổ bê tông móng, cột, dầm sàn (PCB40) và vữa xây trát dẻo mịn (Xây tô).",
-      "image": "https://res.cloudinary.com/bjxiqttm/image/upload/v1795655849/baoximangafica3281488185763-265.jpg",
+      "image": "https://res.cloudinary.com/bjxiqttm/image/upload/v1798596338/ximanghatien.jpg",
       "extraImages": [],
       "imageAlt": "Xi măng Hà Tiên chính hãng",
       "availabilityText": "Còn hàng tại kho",
@@ -432,7 +432,7 @@
     }
   },
   "primaryImageOverrides": {
-    "xi-mang-ha-tien": "https://res.cloudinary.com/bjxiqttm/image/upload/v1795655849/baoximangafica3281488185763-265.jpg",
+    "xi-mang-ha-tien": "https://res.cloudinary.com/bjxiqttm/image/upload/v1798596338/ximanghatien.jpg",
     "gach-ong-gach-dinh": "https://res.cloudinary.com/bjxiqttm/image/upload/v1795702916/images.jpg",
     "sat-thep-xay-dung": "https://res.cloudinary.com/bjxiqttm/image/upload/v1795746607/sat-thep-xay-dung_5.jpg",
     "dai-ly-keo-weber": "https://res.cloudinary.com/bjxiqttm/image/upload/v1795656490/Ba%CC%89ng_gia%CC%81_keo_Weber_Hue%CC%A3%CC%82_Ha%CC%89o.png"

@@ -151,7 +151,7 @@ export const MATERIALS_CATALOG: MaterialProduct[] = [
     shortDesc: 'Xi măng Hà Tiên PCB40/Xây tô và Acifa bao 50kg mới xuất kho mỗi ngày, không vón cục.',
     fullDesc:
       'Cung cấp trực tiếp từ nhà máy xi măng Hà Tiên và Acifa. Bảo quản kho khô ráo trên pallet, đáp ứng cả nhu cầu đổ bê tông móng, cột, dầm sàn (PCB40) và vữa xây trát dẻo mịn (Xây tô).',
-    image: '/src/assets/images/product_cement_bag_1795190797774.jpg',
+    image: 'https://res.cloudinary.com/bjxiqttm/image/upload/v1798596338/ximanghatien.jpg',
     imageAlt: 'Bao xi măng 50kg đặt cạnh mẫu bê tông kiểm định',
     availabilityText: 'Còn hàng tại kho',
     leadTime: 'Giao trong 2–4 giờ khu vực Tân Uyên',
@@ -186,7 +186,7 @@ export const MATERIALS_CATALOG: MaterialProduct[] = [
       },
     ],
     specs: [
-      { label: 'Thương hiệu phân phối', value: 'Hà Tiên chính hãng · Acifa' },
+      { label: 'Thương hiệu phân phối', value: 'Xi măng Hà Tiên chính hãng' },
       { label: 'Tiêu chuẩn chất lượng', value: 'TCVN 6260:2020' },
       { label: 'Quy cách đóng gói', value: '50 kg / bao' },
       { label: 'Ứng dụng chính', value: 'Bê tông kết cấu & Vữa xây tô' },
