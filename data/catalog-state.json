@@ -56,11 +56,11 @@
   "prices": {
     "xm-hatien-pcb40": 105000,
     "xm-hatien-xayto": 85000,
-    "xm-acifa-pcb40": 83000,
+    "xm-acifa-pcb40": 95000,
     "gach-ong-4lo": 12000,
     "gach-dinh-dac": 11000,
-    "thep-phi-6": 16500,
-    "thep-phi-8": 16500,
+    "thep-phi-6": 21000,
+    "thep-phi-8": 21500,
     "thep-phi-10": 118000,
     "thep-phi-12": 170000,
     "thep-phi-14": 232000,
@@ -68,7 +68,7 @@
     "weber-tai-fix-25kg": 225000,
     "weber-tai-vis-25kg": 265000,
     "weber-tai-gres-25kg": 460000,
-    "weber-color-power-1kg": 33000,
+    "weber-color-power-1kg": 34000,
     "sp-1795358482062-v1-062": 95000,
     "kem-vuong-20x20": 82000,
     "kem-vuong-30x30": 124000,
@@ -163,11 +163,11 @@
       "brand": "Công ty Cổ phần Xi măng VICEM Hà Tiên",
       "shortDesc": "Xi măng Hà Tiên PCB40/Xây tô bao 50kg mới xuất kho mỗi ngày, không vón cục.",
       "fullDesc": "Cung cấp trực tiếp từ nhà máy xi măng Hà Tiên. Bảo quản kho khô ráo trên pallet, đáp ứng cả nhu cầu đổ bê tông móng, cột, dầm sàn (PCB40) và vữa xây trát dẻo mịn (Xây tô).",
-      "image": "/uploads/1795358498122_986_xi-mang-vicem-pcb40_fdf305337291.jpg",
+      "image": "https://res.cloudinary.com/bjxiqttm/image/upload/v1795655849/baoximangafica3281488185763-265.jpg",
       "extraImages": [],
       "imageAlt": "Xi măng Hà Tiên chính hãng",
       "availabilityText": "Còn hàng tại kho",
-      "leadTime": "Giao trong 2-3 giờ khu vực Tân Uyên",
+      "leadTime": "Giao trong 2-3 giờ khu vực Tân Uyên và các khu vực lân cận",
       "bulkNote": "Gọi 0913 622 702 để chốt giá tốt khi lấy theo tấn / xe.",
       "variants": [
         {
@@ -225,7 +225,7 @@
       "brand": "Gạch Tuynel Bình Dương",
       "shortDesc": "Gạch ống 4 lỗ đủ (8*18), gạch đinh đặc, ít vỡ cạnh khi vận chuyển.",
       "fullDesc": "Gạch đất sét nung lò Tuynel đạt chuẩn xây dựng dân dụng và nhà xưởng. Giao lẻ theo thiên (1.000 viên) hoặc nguyên xe tải xếp gọn tại công trình.",
-      "image": "/api/uploads/1795360185044_243_images_edited.jpg",
+      "image": "https://res.cloudinary.com/bjxiqttm/image/upload/v1795655774/ximang_cat_17.jpg",
       "extraImages": [],
       "imageAlt": "Gạch ống, gạch đinh & gạch xây các loại",
       "availabilityText": "Còn hàng tại kho",
@@ -278,7 +278,7 @@
       "brand": "Hòa Phát · Pomina · Việt Nhật",
       "shortDesc": "Đầy đủ thép cuộn Ø6, Ø8 và thép cây gân Ø10, Ø12, Ø14, Ø16, Ø18, Ø20 chuẩn cây 11,7m.",
       "fullDesc": "Sắt thép xây dựng chính hãng đủ ký, đủ ly, hỗ trợ giao xe cẩu tận công trình và cắt uốn theo yêu cầu. Đơn giá biến động theo thị trường được cửa hàng cập nhật trực tiếp mỗi ngày.",
-      "image": "/src/assets/images/product_steel_rebar_1795190797822.jpg",
+      "image": "https://res.cloudinary.com/bjxiqttm/image/upload/v1795746607/sat-thep-xay-dung_5.jpg",
       "extraImages": [],
       "imageAlt": "Sắt thép xây dựng phi 6, 8, 10, 12, 14, 16...",
       "availabilityText": "Còn hàng tại kho",
@@ -290,7 +290,7 @@
           "label": "Sắt 6 cuộn (Ø6) · Tính theo kg",
           "sku": "TH-P06",
           "unit": "kg",
-          "price": 16500,
+          "price": 21000,
           "stockQty": 100,
           "weightKg": 10
         },
@@ -299,7 +299,7 @@
           "label": "Sắt 8 cuộn gân (Ø8) · Tính theo kg",
           "sku": "TH-P08",
           "unit": "kg",
-          "price": 16500,
+          "price": 21500,
           "stockQty": 100,
           "weightKg": 10
         },
@@ -314,7 +314,7 @@
         },
         {
           "id": "thep-phi-12",
-          "label": "Thép cây vằn Phi 12 (Ø12) · Cây 11,7m",
+          "label": "Sắt 12 Nhật (Ø12) · Cây 11,7m",
           "sku": "TH-P12",
           "unit": "cây 11,7m",
           "price": 170000,
@@ -323,7 +323,7 @@
         },
         {
           "id": "thep-phi-14",
-          "label": "Thép cây vằn Phi 14 (Ø14) · Cây 11,7m",
+          "label": "Sắt 14 Nhật (Ø14) · Cây 11,7m",
           "sku": "TH-P14",
           "unit": "cây 11,7m",
           "price": 232000,
@@ -332,7 +332,7 @@
         },
         {
           "id": "thep-phi-16",
-          "label": "Thép cây vằn Phi 16 (Ø16) · Cây 11,7m",
+          "label": "Sắt 16 Nhật (Ø16) · Cây 11,7m",
           "sku": "TH-P16",
           "unit": "cây 11,7m",
           "price": 304000,
@@ -367,7 +367,7 @@
       "brand": "Weber (Saint-Gobain)",
       "shortDesc": "Keo dán gạch Weber.tai fix, tai vis, tai gres chống bong tróc & keo chà ron Webercolor.",
       "fullDesc": "VLXD Huệ Hảo là đại lý phân phối keo Weber chính hãng từ tập đoàn Saint-Gobain. Giải pháp ốp lát gạch khổ lớn, gạch ít hút nước Porcelain, khu vực ẩm ướt và hồ bơi đạt độ bám dính gấp đôi hồ dầu truyền thống.",
-      "image": "/api/uploads/1795360372807_617_images__1__edited.jpg",
+      "image": "https://res.cloudinary.com/bjxiqttm/image/upload/v1795656490/Ba%CC%89ng_gia%CC%81_keo_Weber_Hue%CC%A3%CC%82_Ha%CC%89o.png",
       "extraImages": [],
       "imageAlt": "Keo dán gạch",
       "availabilityText": "Đại lý chính hãng",
@@ -406,7 +406,7 @@
           "label": "Keo chà ron siêu trắng cao cấp Weber · Gói 1kg",
           "sku": "WB-RON-1KG",
           "unit": "gói 1kg",
-          "price": 33000,
+          "price": 34000,
           "stockQty": 100,
           "weightKg": 10
         }
@@ -432,13 +432,13 @@
     }
   },
   "primaryImageOverrides": {
-    "xi-mang-ha-tien-acifa": "/uploads/1795358498122_986_xi-mang-vicem-pcb40_fdf305337291.jpg",
-    "gach-ong-gach-dinh": "/api/uploads/1795360185044_243_images_edited.jpg",
-    "sat-thep-xay-dung": "/src/assets/images/product_steel_rebar_1795190797822.jpg",
-    "dai-ly-keo-weber": "/api/uploads/1795360372807_617_images__1__edited.jpg"
+    "xi-mang-ha-tien": "https://res.cloudinary.com/bjxiqttm/image/upload/v1795655849/baoximangafica3281488185763-265.jpg",
+    "gach-ong-gach-dinh": "https://res.cloudinary.com/bjxiqttm/image/upload/v1795702916/images.jpg",
+    "sat-thep-xay-dung": "https://res.cloudinary.com/bjxiqttm/image/upload/v1795746607/sat-thep-xay-dung_5.jpg",
+    "dai-ly-keo-weber": "https://res.cloudinary.com/bjxiqttm/image/upload/v1795656490/Ba%CC%89ng_gia%CC%81_keo_Weber_Hue%CC%A3%CC%82_Ha%CC%89o.png"
   },
   "extraImagesByProduct": {
-    "xi-mang-ha-tien-acifa": [],
+    "xi-mang-ha-tien": [],
     "gach-ong-gach-dinh": [],
     "sat-thep-xay-dung": [],
     "dai-ly-keo-weber": []
